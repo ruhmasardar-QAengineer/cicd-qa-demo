@@ -2,7 +2,7 @@ import sqlite3
 
 QUERIES = {
     "how many orders": "SELECT COUNT(*) FROM orders",
-    "total sales": "SELECT SUM(amount) FROM orders",
+    "total sales": "SELECT COUNT(amount) FROM orders",
 }
 
 
